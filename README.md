@@ -24,3 +24,7 @@ Unofficial rootless native ChatGPT installer for Valve Steam Frame and SteamOS A
 本專案旨在以使用者目錄部署官方 Linux ARM64 ChatGPT 客戶端。2026 年 12 月 2 日已有一台 Steam Frame 手動解包並成功啟動的回報，桌面捷徑亦已建立。先前測試曾修改系統金鑰及套件庫，因此全新設備的零 root 安裝仍待驗證。
 
 本專案並非 OpenAI 或 Valve 官方專案，不包含官方客戶端。安裝工具與官方客戶端的授權各自獨立。
+
+## Experimental test
+
+Clone this repository and run `bash install.sh` as a normal user. Default package version: 26.1123.92249. The signing pin was transcribed from the upstream installer displayed on the test device; independent upstream retrieval is pending. Both the package and repository database signatures must verify. This script has not yet been tested on hardware. Do not use sudo. Existing ~/chatgpt installations are left in place.
