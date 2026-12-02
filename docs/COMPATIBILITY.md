@@ -21,3 +21,7 @@ Tester-reported results on the same previously configured Steam Frame:
 - PASS: native application relaunch.
 
 This supersedes the earlier unverified uninstall status. Application-level reinstall is validated on one device; factory-clean device compatibility, reboot, login, voice, update, rollback and independent signing-pin authentication remain pending.
+
+## TEST 003 — 2026-12-03
+
+Tester reported all normal after the requested reboot, application-menu launch, login and conversation checks. This is a general tester report, not independently instrumented verification. Voice, update, rollback, factory-clean device compatibility and independent signing-pin authentication remain pending.
