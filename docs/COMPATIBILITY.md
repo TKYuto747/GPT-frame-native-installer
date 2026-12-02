@@ -8,3 +8,16 @@ The earlier manual installation may have left system repository and keyring chan
 ## 2026-12-03 automated hardware test
 
 PASS (one previously configured Steam Frame): zero-argument install as normal user, isolated GPG keyring, package and database signature verification, deployment, and application launch (tester reported success). Package version 26.1123.92249. Clean factory device, login, voice, reboot, desktop-menu launch, update, rollback and uninstall remain unverified. Independent upstream signing-pin authentication remains pending.
+
+## TEST 002 — 2026-12-03
+
+Tester-reported results on the same previously configured Steam Frame:
+
+- PASS: uninstall.
+- PASS: installer-managed deployment directory removed.
+- PASS: SteamOS read-only protection enabled.
+- PASS: package redownload and signature verification.
+- PASS: reinstall.
+- PASS: native application relaunch.
+
+This supersedes the earlier unverified uninstall status. Application-level reinstall is validated on one device; factory-clean device compatibility, reboot, login, voice, update, rollback and independent signing-pin authentication remain pending.
