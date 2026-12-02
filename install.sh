@@ -50,7 +50,7 @@ icon="$base/current/usr/share/pixmaps/chatgpt.png"
 [[ -f $icon ]] || icon=chatgpt
 cat > "$HOME/.local/share/applications/frame-chatgpt.desktop" <<EOF
 [Desktop Entry]
-Name=ChatGPT (Steam Frame)
+Name=ChatGPT
 Exec="$base/current/usr/bin/chatgpt"
 Icon=$icon
 Terminal=false
